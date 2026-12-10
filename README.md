@@ -86,7 +86,13 @@ what to do and offers:
 - **Select folder…** – point to an existing installation (the folder that contains `setupc.exe`)
 - **Check again** / **Exit**
 
-### 2. Build ComTcpBridge
+### 2. Get ComTcpBridge
+
+**Download:** a ready-made `ComTcpBridge.exe` (with a SHA-256 checksum) is attached to each
+[release](https://github.com/pe5jw/ComTcpBridge/releases). The exe is not code-signed, so Windows
+SmartScreen may show a warning. It needs the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0).
+
+**Or build it yourself:**
 
 ```
 git clone https://github.com/pe5jw/ComTcpBridge.git
@@ -106,6 +112,13 @@ The result is `publish\ComTcpBridge.exe`. You can copy that single file wherever
 
 Start `ComTcpBridge.exe`. Windows will ask for administrator permission (UAC). A second instance
 cannot be started; if the app is already running you will get a notice.
+
+## Screenshots
+
+<!-- Add screenshots to docs/images and uncomment:
+![Tray menu](docs/images/tray-menu.png)
+![Configuration window](docs/images/config.png)
+-->
 
 ## Using the app
 
@@ -243,8 +256,7 @@ automatically.
 
 ## Contributing
 
-Issues and pull requests are welcome. Please keep changes focused and describe how you tested
-them (Windows version, com0com version, what the bridge was connected to).
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
