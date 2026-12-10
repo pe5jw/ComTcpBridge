@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>ComTcpBridge</AssemblyName>
+    <RootNamespace>ComTcpBridge</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>ComTcpBridge</Product>
+    <Authors>Joeri (PE5JW)</Authors>
+    <Copyright>Copyright (c) 2026 Joeri (PE5JW)</Copyright>
+    <Description>Windows tray app that connects a virtual COM port (com0com) to a remote TCP address.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryType>git</RepositoryType>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+</Project>
